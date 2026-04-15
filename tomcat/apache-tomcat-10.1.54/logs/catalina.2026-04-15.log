@@ -1,0 +1,56 @@
+15-Apr-2026 08:48:08.266 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.54
+15-Apr-2026 08:48:08.271 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Mar 30 2026 22:31:53 UTC
+15-Apr-2026 08:48:08.272 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.54.0
+15-Apr-2026 08:48:08.272 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+15-Apr-2026 08:48:08.272 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+15-Apr-2026 08:48:08.272 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+15-Apr-2026 08:48:08.272 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-17.0.18
+15-Apr-2026 08:48:08.272 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.18+8-LTS-264
+15-Apr-2026 08:48:08.274 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+15-Apr-2026 08:48:08.274 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         D:\arafat-dev\Depatmant-Cse\8-Semester\Advanced Java\Java-mid-question-anware\tomcat\apache-tomcat-10.1.54
+15-Apr-2026 08:48:08.274 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         D:\arafat-dev\Depatmant-Cse\8-Semester\Advanced Java\Java-mid-question-anware\tomcat\apache-tomcat-10.1.54
+15-Apr-2026 08:48:08.287 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=D:\arafat-dev\Depatmant-Cse\8-Semester\Advanced Java\Java-mid-question-anware\tomcat\apache-tomcat-10.1.54\conf\logging.properties
+15-Apr-2026 08:48:08.287 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+15-Apr-2026 08:48:08.287 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+15-Apr-2026 08:48:08.289 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+15-Apr-2026 08:48:08.289 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+15-Apr-2026 08:48:08.289 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+15-Apr-2026 08:48:08.289 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+15-Apr-2026 08:48:08.290 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+15-Apr-2026 08:48:08.290 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+15-Apr-2026 08:48:08.290 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+15-Apr-2026 08:48:08.290 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+15-Apr-2026 08:48:08.290 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=D:\arafat-dev\Depatmant-Cse\8-Semester\Advanced Java\Java-mid-question-anware\tomcat\apache-tomcat-10.1.54
+15-Apr-2026 08:48:08.290 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=D:\arafat-dev\Depatmant-Cse\8-Semester\Advanced Java\Java-mid-question-anware\tomcat\apache-tomcat-10.1.54
+15-Apr-2026 08:48:08.291 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=D:\arafat-dev\Depatmant-Cse\8-Semester\Advanced Java\Java-mid-question-anware\tomcat\apache-tomcat-10.1.54\temp
+15-Apr-2026 08:48:08.841 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [2.0.14] using APR version [1.7.6].
+15-Apr-2026 08:48:08.847 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.5.5 27 Jan 2026]
+15-Apr-2026 08:48:09.103 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+15-Apr-2026 08:48:09.133 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [1054] milliseconds
+15-Apr-2026 08:48:09.190 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+15-Apr-2026 08:48:09.191 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.54]
+15-Apr-2026 08:48:09.225 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [D:\arafat-dev\Depatmant-Cse\8-Semester\Advanced Java\Java-mid-question-anware\tomcat\apache-tomcat-10.1.54\webapps\central-health-database.war]
+15-Apr-2026 08:48:10.906 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+15-Apr-2026 08:48:11.128 INFO [main] org.springframework.web.servlet.FrameworkServlet.initServletBean Initializing Servlet 'dispatcher'
+15-Apr-2026 08:48:12.284 INFO [main] org.springframework.web.servlet.FrameworkServlet.initServletBean Completed initialization in 1155 ms
+15-Apr-2026 08:48:12.299 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [D:\arafat-dev\Depatmant-Cse\8-Semester\Advanced Java\Java-mid-question-anware\tomcat\apache-tomcat-10.1.54\webapps\central-health-database.war] has finished in [3,073] ms
+15-Apr-2026 08:48:12.300 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [D:\arafat-dev\Depatmant-Cse\8-Semester\Advanced Java\Java-mid-question-anware\tomcat\apache-tomcat-10.1.54\webapps\docs]
+15-Apr-2026 08:48:12.340 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [D:\arafat-dev\Depatmant-Cse\8-Semester\Advanced Java\Java-mid-question-anware\tomcat\apache-tomcat-10.1.54\webapps\docs] has finished in [40] ms
+15-Apr-2026 08:48:12.340 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [D:\arafat-dev\Depatmant-Cse\8-Semester\Advanced Java\Java-mid-question-anware\tomcat\apache-tomcat-10.1.54\webapps\examples]
+15-Apr-2026 08:48:12.699 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [D:\arafat-dev\Depatmant-Cse\8-Semester\Advanced Java\Java-mid-question-anware\tomcat\apache-tomcat-10.1.54\webapps\examples] has finished in [359] ms
+15-Apr-2026 08:48:12.700 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [D:\arafat-dev\Depatmant-Cse\8-Semester\Advanced Java\Java-mid-question-anware\tomcat\apache-tomcat-10.1.54\webapps\host-manager]
+15-Apr-2026 08:48:12.745 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [D:\arafat-dev\Depatmant-Cse\8-Semester\Advanced Java\Java-mid-question-anware\tomcat\apache-tomcat-10.1.54\webapps\host-manager] has finished in [44] ms
+15-Apr-2026 08:48:12.745 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [D:\arafat-dev\Depatmant-Cse\8-Semester\Advanced Java\Java-mid-question-anware\tomcat\apache-tomcat-10.1.54\webapps\manager]
+15-Apr-2026 08:48:12.784 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [D:\arafat-dev\Depatmant-Cse\8-Semester\Advanced Java\Java-mid-question-anware\tomcat\apache-tomcat-10.1.54\webapps\manager] has finished in [39] ms
+15-Apr-2026 08:48:12.785 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [D:\arafat-dev\Depatmant-Cse\8-Semester\Advanced Java\Java-mid-question-anware\tomcat\apache-tomcat-10.1.54\webapps\ROOT]
+15-Apr-2026 08:48:12.824 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [D:\arafat-dev\Depatmant-Cse\8-Semester\Advanced Java\Java-mid-question-anware\tomcat\apache-tomcat-10.1.54\webapps\ROOT] has finished in [40] ms
+15-Apr-2026 08:48:12.833 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+15-Apr-2026 08:48:12.896 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [3762] milliseconds
+15-Apr-2026 08:57:13.407 INFO [Catalina-utility-1] org.apache.catalina.users.MemoryUserDatabase.backgroundProcess Reloading memory user database [UserDatabase] from updated source [file:/D:/arafat-dev/Depatmant-Cse/8-Semester/Advanced%20Java/Java-mid-question-anware/tomcat/apache-tomcat-10.1.54/conf/tomcat-users.xml]
+15-Apr-2026 08:57:13.408 SEVERE [Catalina-utility-1] org.apache.catalina.users.MemoryUserDatabase.open The specified user database [conf/tomcat-users.xml] could not be found
+15-Apr-2026 08:57:13.923 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.undeploy Undeploying context []
+15-Apr-2026 08:57:14.440 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.undeploy Undeploying context [/examples]
+15-Apr-2026 08:57:14.954 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.undeploy Undeploying context [/host-manager]
+15-Apr-2026 08:57:14.962 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.undeploy Undeploying context [/central-health-database]
+15-Apr-2026 08:57:15.475 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.undeploy Undeploying context [/manager]
+15-Apr-2026 08:57:15.992 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.undeploy Undeploying context [/docs]

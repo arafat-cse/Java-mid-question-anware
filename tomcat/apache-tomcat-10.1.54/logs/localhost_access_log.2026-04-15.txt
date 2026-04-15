@@ -1,0 +1,14 @@
+0:0:0:0:0:0:0:1 - - [15/Apr/2026:08:48:26 +0600] "GET /central-health-database/ HTTP/1.1" 200 1597
+0:0:0:0:0:0:0:1 - - [15/Apr/2026:08:49:35 +0600] "GET /central-health-database/ HTTP/1.1" 200 1597
+0:0:0:0:0:0:0:1 - - [15/Apr/2026:08:49:35 +0600] "GET /favicon.ico HTTP/1.1" 200 21630
+0:0:0:0:0:0:0:1 - - [15/Apr/2026:08:50:01 +0600] "GET /central-health-database/createPrescription.jsp HTTP/1.1" 200 1597
+0:0:0:0:0:0:0:1 - - [15/Apr/2026:08:50:11 +0600] "GET /central-health-database/upcoming-patients HTTP/1.1" 500 8351
+0:0:0:0:0:0:0:1 - - [15/Apr/2026:08:50:27 +0600] "GET / HTTP/1.1" 200 11437
+0:0:0:0:0:0:0:1 - - [15/Apr/2026:08:50:27 +0600] "GET /tomcat.css HTTP/1.1" 200 5981
+0:0:0:0:0:0:0:1 - - [15/Apr/2026:08:50:27 +0600] "GET /tomcat.svg HTTP/1.1" 200 68761
+0:0:0:0:0:0:0:1 - - [15/Apr/2026:08:50:27 +0600] "GET /asf-logo-wide.svg HTTP/1.1" 200 7147
+0:0:0:0:0:0:0:1 - - [15/Apr/2026:08:50:27 +0600] "GET /bg-nav.png HTTP/1.1" 200 1401
+0:0:0:0:0:0:0:1 - - [15/Apr/2026:08:50:27 +0600] "GET /bg-upper.png HTTP/1.1" 200 3103
+0:0:0:0:0:0:0:1 - - [15/Apr/2026:08:50:27 +0600] "GET /bg-button.png HTTP/1.1" 200 713
+0:0:0:0:0:0:0:1 - - [15/Apr/2026:08:50:27 +0600] "GET /bg-middle.png HTTP/1.1" 200 1918
+0:0:0:0:0:0:0:1 - - [15/Apr/2026:08:50:42 +0600] "GET /central-health-database/upcoming-patients HTTP/1.1" 500 8351
